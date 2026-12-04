@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Beatbench 12</title>
+<meta name="description" content="Beatbench 12 is a sampler and groovebox that runs in the browser, with six kits, twelve pads, four sound groups and a 16-step sequencer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --card2:#1c2128; --line:#30363d; --txt:#c9d1d9; --head:#e6edf3; --dim:#8b949e;
+    --mint:#6ff2c2; --amber:#ffb547; --violet:#b39cff; --coral:#ff7a8a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--txt);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6}
+  a{color:var(--mint)}
+  a:focus-visible,.btn:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:900px;margin:0 auto;padding:28px 20px 60px}
+
+  nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:40px}
+  .brand{font-weight:700;letter-spacing:.06em;font-size:15px;color:var(--head);text-decoration:none}
+  .brand small{display:block;font-weight:400;color:var(--dim);font-size:11px;letter-spacing:.12em}
+  .navlinks{display:flex;gap:18px;font-size:14px;flex-wrap:wrap}
+  .navlinks a{color:var(--dim);text-decoration:none}
+  .navlinks a:hover{color:var(--head)}
+
+  h1{font-size:clamp(32px,6vw,48px);line-height:1.1;color:var(--head);margin:0 0 14px;letter-spacing:-.01em}
+  .lede{font-size:18px;max-width:640px;margin:0 0 26px}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;border:1px solid var(--line);
+    background:#2d333b;color:var(--head);text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.03em}
+  .btn:hover{border-color:var(--dim)}
+  .btn.primary{background:var(--mint);border-color:var(--mint);color:#0d1117}
+  .btn svg{width:16px;height:16px;fill:currentColor}
+
+  .video{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;margin-bottom:10px}
+  video{display:block;width:100%;height:auto;border-radius:10px;background:#000;aspect-ratio:16/9}
+  .vnote{font-size:13px;color:var(--dim);margin:0 0 48px}
+
+  h2{font-size:24px;color:var(--head);margin:0 0 14px}
+  section{margin-bottom:48px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  @media (max-width:600px){ .grid{grid-template-columns:1fr} }
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .card h3{font-size:16px;color:var(--head);margin:0 0 6px;display:flex;align-items:center;gap:8px}
+  .card p{margin:0;font-size:15px}
+  .tag{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;width:24px;height:24px;border-radius:6px;
+    display:inline-flex;align-items:center;justify-content:center;color:#0d1117}
+  .tA{background:var(--mint)} .tB{background:var(--amber)} .tC{background:var(--violet)} .tD{background:var(--coral)}
+
+  ol.steps{margin:0;padding-left:22px}
+  ol.steps li{margin-bottom:6px}
+  kbd{font-family:'JetBrains Mono',monospace;font-size:12px;background:#2d333b;border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:var(--head)}
+  .keys{width:100%;border-collapse:collapse;font-size:15px}
+  .keys th,.keys td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  .keys th{color:var(--dim);font-weight:500;font-size:13px;letter-spacing:.04em}
+  .keys td:first-child{white-space:nowrap}
+  .note{background:var(--card2);border-left:3px solid var(--amber);border-radius:6px;padding:10px 14px;font-size:15px;margin-top:14px}
+
+  footer{border-top:1px solid var(--line);padding-top:20px;font-size:14px;color:var(--dim);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="brand" href="./">BEATBENCH 12<small>BROWSER SAMPLER · COMPOSER</small></a>
+    <div class="navlinks">
+      <a href="./">Open Beatbench</a>
+      <a href="https://github.com/martinsolent/Beatbench_Groovebox#readme">README</a>
+      <a href="https://github.com/martinsolent/Beatbench_Groovebox">GitHub</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>About Beatbench 12</h1>
+    <p class="lede">Beatbench 12 is a sampler and groovebox that runs in the browser. Pick a kit, press play, and build beats with twelve pads, four sound groups and a 16-step sequencer. It works with a mouse, a touchscreen or the keyboard.</p>
+    <div class="actions">
+      <a class="btn primary" href="./">▶ Open Beatbench</a>
+      <a class="btn" href="https://github.com/martinsolent/Beatbench_Groovebox">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        View on GitHub</a>
+      <a class="btn" href="https://github.com/martinsolent/Beatbench_Groovebox#readme">Read the README</a>
+    </div>
+  </header>
+
+  <div class="video">
+    <video controls preload="metadata" poster="media/beatbench-poster.jpg">
+      <source src="media/beatbench-overview.mp4" type="video/mp4">
+      <track kind="captions" src="media/beatbench-overview.vtt" srclang="en" label="English">
+      Your browser can't play this video. <a href="media/beatbench-overview.mp4">Download the overview video</a>.
+    </video>
+  </div>
+  <p class="vnote">A narrated tour of Beatbench in under two minutes. Captions are available from the player's CC button.</p>
+
+  <section aria-labelledby="what">
+    <h2 id="what">What's in the box</h2>
+    <div class="grid">
+      <div class="card"><h3>Six kits</h3><p>Boom Bap, House, Jungle, Lo-Fi, Synth-Pop and Classics, each with its own sounds, tempo and starter beat.</p></div>
+      <div class="card"><h3>16-step sequencer</h3><p>Toggle steps for any pad, or press REC and play live. Hits snap to the nearest step.</p></div>
+      <div class="card"><h3>Filter and effects</h3><p>A high-pass/low-pass fader, plus hold-to-use delay, reverb, bitcrush and beat repeat.</p></div>
+      <div class="card"><h3>Your own samples</h3><p>Load or drop audio files onto pads, or resample Beatbench's own output into a pad.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="groups">
+    <h2 id="groups">The four sound groups</h2>
+    <div class="grid">
+      <div class="card"><h3><span class="tag tA">A</span>Drums</h3><p>Twelve drum and percussion sounds for the current kit.</p></div>
+      <div class="card"><h3><span class="tag tB">B</span>Bass</h3><p>Bass notes from C to B. The bass voice changes with the kit.</p></div>
+      <div class="card"><h3><span class="tag tC">C</span>Keys</h3><p>Keys, organ chords, pads or leads. In the Classics kit these are melodies from public-domain pieces.</p></div>
+      <div class="card"><h3><span class="tag tD">D</span>Samples</h3><p>Your own sounds. Group D is shared across every kit.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="start">
+    <h2 id="start">Getting started</h2>
+    <ol class="steps">
+      <li>Open <a href="./">Beatbench 12</a> and pick a kit.</li>
+      <li>Press <b>PLAY</b> or <kbd>Space</kbd> to hear the starter beat.</li>
+      <li>Tap a pad to play it and select it, then tap the step buttons to change when it plays.</li>
+      <li>Try the fader and the effect buttons while the beat loops.</li>
+      <li>Switch to group D and press <b>LOAD</b> to add a sound of your own.</li>
+    </ol>
+    <p class="note">Patterns are saved in your browser for each kit, so they're still there next time on the same device. Samples last until you close or reload the page. On an iPhone, turn the silent switch off to hear sound.</p>
+  </section>
+
+  <section aria-labelledby="keys">
+    <h2 id="keys">Keyboard shortcuts</h2>
+    <table class="keys">
+      <thead><tr><th scope="col">Key</th><th scope="col">Action</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>Q</kbd>–<kbd>R</kbd>, <kbd>A</kbd>–<kbd>F</kbd>, <kbd>Z</kbd>–<kbd>V</kbd></td><td>Play pads 1 to 12</td></tr>
+        <tr><td><kbd>1</kbd>–<kbd>4</kbd></td><td>Switch to group A, B, C or D</td></tr>
+        <tr><td><kbd>Space</kbd></td><td>Play / stop</td></tr>
+        <tr><td><kbd>.</kbd></td><td>Record on / off</td></tr>
+        <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Previous / next kit</td></tr>
+        <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Tempo up / down</td></tr>
+        <tr><td><kbd>5</kbd>–<kbd>8</kbd> (hold)</td><td>Delay, reverb, crush, repeat</td></tr>
+      </tbody>
+    </table>
+    <p>The <a href="https://github.com/martinsolent/Beatbench_Groovebox#readme">README</a> covers every control in more detail.</p>
+  </section>
+
+  <footer>
+    <span>Beatbench 12</span>
+    <span><a href="./">Open Beatbench</a> · <a href="https://github.com/martinsolent/Beatbench_Groovebox#readme">README</a> · <a href="https://github.com/martinsolent/Beatbench_Groovebox">GitHub repo</a></span>
+  </footer>
+</div>
+</body>
+</html>
