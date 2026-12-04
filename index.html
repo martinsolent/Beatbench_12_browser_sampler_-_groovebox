@@ -135,6 +135,7 @@
   <header>
     <div class="brand">BEATBENCH 12<small>BROWSER SAMPLER · COMPOSER</small></div>
     <div class="leds" id="leds" aria-hidden="true"></div>
+    <button class="sbtn" id="fs" aria-label="Toggle full screen">⛶ FULL</button>
   </header>
 
   <div class="screen" aria-live="polite">
@@ -789,6 +790,10 @@ function loop(){
   }
 }
 $('#vol').value = state.volume*100; $('#swing').value = KD().swing;
+const fsBtn = $('#fs');
+if (!document.fullscreenEnabled) fsBtn.hidden = true;
+fsBtn.onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(()=>{});
+document.addEventListener('fullscreenchange', () => { fsBtn.textContent = document.fullscreenElement ? '✕ EXIT' : '⛶ FULL'; });
 renderAll(); loop();
 })();
 </script>
